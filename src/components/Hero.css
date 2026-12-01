@@ -1,0 +1,63 @@
+.hero {
+  padding: 0 0 var(--gap);
+}
+
+/* Two cards of the same height side by side. */
+.hero-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--gap);
+}
+
+.hero-image {
+  width: 100%;
+  height: 100%;
+  min-height: 420px;
+  border-radius: var(--radius);
+  object-fit: cover;
+}
+
+.hero-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 48px;
+}
+
+.hero-role {
+  margin-bottom: 16px;
+  font-weight: 400;
+}
+
+.hero h1 {
+  max-width: 480px;
+  font-size: clamp(2.6rem, 5vw, 4.2rem);
+}
+
+.hero-intro {
+  max-width: 520px;
+  margin-top: 24px;
+  color: var(--gray);
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 32px;
+}
+
+@media (max-width: 800px) {
+  .hero-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-image {
+    min-height: 0;
+    height: 300px;
+  }
+
+  .hero-text {
+    padding: 32px 24px;
+  }
+}

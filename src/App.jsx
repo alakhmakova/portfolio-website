@@ -1,12 +1,13 @@
 import Header from './components/Header.jsx'
+import Hero from './components/Hero.jsx'
 import Footer from './components/Footer.jsx'
 
 function App() {
   return (
     <div id="top">
       <Header />
-      <main className="container">
-        <h1>Anastasiya Lakhmakova</h1>
+      <main>
+        <Hero />
       </main>
       <Footer />
     </div>
