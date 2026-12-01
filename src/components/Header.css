@@ -1,0 +1,100 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  padding: 12px 0;
+  background-color: var(--lime);
+}
+
+/* Rounded light bar with the name on the left and the links on the right. */
+.header-bar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 56px;
+  padding: 0 24px;
+  border-radius: var(--radius);
+  background-color: var(--cream);
+}
+
+.logo {
+  font-size: 1.15rem;
+  font-weight: 400;
+  text-decoration: none;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.nav a {
+  font-size: 0.95rem;
+  text-decoration: none;
+}
+
+.nav a:hover {
+  text-decoration: underline;
+}
+
+/* The My CV link is a lime button, so that it is easy to notice. */
+.nav .nav-cv {
+  padding: 8px 20px;
+  border-radius: 50px;
+  background-color: var(--lime);
+  font-weight: 400;
+}
+
+.nav .nav-cv:hover {
+  background-color: #d3ec9a;
+  text-decoration: none;
+}
+
+/* The menu button is only visible on small screens. */
+.menu-button {
+  display: none;
+  padding: 6px 18px;
+  border: 1px solid var(--navy);
+  border-radius: 50px;
+  background-color: transparent;
+  color: var(--navy);
+  font-family: var(--font);
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+@media (max-width: 700px) {
+  .menu-button {
+    display: block;
+  }
+
+  /* The navigation is hidden until the menu button is pressed. */
+  .nav {
+    display: none;
+    position: absolute;
+    top: 64px;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    border-radius: var(--radius);
+    background-color: var(--cream);
+    box-shadow: 0 8px 24px rgba(37, 44, 69, 0.15);
+  }
+
+  .nav-open {
+    display: flex;
+  }
+
+  .nav a {
+    padding: 14px 24px;
+  }
+
+  .nav .nav-cv {
+    margin: 8px 24px 16px;
+    text-align: center;
+  }
+}

@@ -1,8 +1,15 @@
+import Header from './components/Header.jsx'
+import Footer from './components/Footer.jsx'
+
 function App() {
   return (
-    <main className="container">
-      <h1>Anastasiya Lakhmakova</h1>
-    </main>
+    <div id="top">
+      <Header />
+      <main className="container">
+        <h1>Anastasiya Lakhmakova</h1>
+      </main>
+      <Footer />
+    </div>
   )
 }
 

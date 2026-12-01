@@ -1,0 +1,61 @@
+.footer {
+  padding: var(--gap) 0;
+  background-color: var(--lime);
+}
+
+/* Three dark cards in a row: the last one is wider. */
+.footer-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr 2fr;
+  gap: var(--gap);
+}
+
+.footer-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-height: 200px;
+  padding: 40px;
+  border-radius: var(--radius);
+  background-color: var(--navy);
+  color: var(--white);
+  font-size: 0.9rem;
+}
+
+.footer-card a {
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.footer-card a:hover {
+  text-decoration: underline;
+}
+
+.footer-name {
+  font-size: 1.4rem;
+}
+
+/* Round links, like the social icons in the design. */
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.footer-links a {
+  padding: 4px 14px;
+  border: 1px solid var(--white);
+  border-radius: 50px;
+}
+
+@media (max-width: 900px) {
+  .footer-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-card {
+    min-height: 0;
+    padding: 32px;
+  }
+}
