@@ -1,0 +1,79 @@
+.skills {
+  padding-bottom: var(--gap);
+}
+
+/* Cards on the left, the picture on the right. */
+.skills-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--gap);
+}
+
+.skills-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.skill-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 24px;
+}
+
+/* Small lime square with the number of the card. */
+.skill-number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  background-color: var(--lime);
+  font-size: 0.9rem;
+  font-weight: 400;
+}
+
+.skill-card h3 {
+  margin-bottom: 6px;
+  font-size: 1.4rem;
+}
+
+.skill-card p {
+  font-size: 0.9rem;
+  color: var(--gray);
+}
+
+/* The picture box takes the height of the list of cards.
+   The image is placed absolutely inside it, so the image itself
+   can not make the section taller. The box has the same cream color
+   as the background of the picture. */
+.skills-picture {
+  position: relative;
+  border-radius: var(--radius);
+  background-color: var(--cream);
+}
+
+.skills-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: var(--radius);
+  object-fit: contain;
+}
+
+@media (max-width: 800px) {
+  .skills-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .skills-picture {
+    height: 320px;
+  }
+}

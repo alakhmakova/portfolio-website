@@ -1,0 +1,67 @@
+.about {
+  padding-bottom: var(--gap);
+}
+
+/* Grid with three rows: one wide card, two cards, one wide picture. */
+.about-grid {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  gap: var(--gap);
+}
+
+/* Lime card with the text at the bottom. */
+.about-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 240px;
+  padding: 32px;
+  border-radius: var(--radius);
+  background-color: var(--lime);
+}
+
+.about-card h3 {
+  margin-bottom: 12px;
+  font-size: 1.6rem;
+}
+
+.about-card p {
+  max-width: 640px;
+  font-size: 0.95rem;
+}
+
+.about-story {
+  grid-column: span 2;
+}
+
+.about-button {
+  align-items: flex-end;
+}
+
+.about-image {
+  grid-column: span 2;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  object-fit: cover;
+}
+
+@media (max-width: 700px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-story,
+  .about-image {
+    grid-column: span 1;
+  }
+
+  .about-card {
+    min-height: 0;
+    padding: 24px;
+  }
+
+  .about-button {
+    align-items: flex-start;
+  }
+}
