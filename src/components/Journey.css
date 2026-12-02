@@ -1,0 +1,73 @@
+.journey {
+  padding-bottom: var(--gap);
+}
+
+.journey-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Every step is a light card: the type and the dates on the left,
+   the text on the right. */
+.journey-card {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 32px;
+  padding: 32px;
+}
+
+.journey-type {
+  display: inline-block;
+  margin-bottom: 8px;
+  padding: 4px 12px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 400;
+}
+
+/* Every type of step has its own color. */
+.journey-type-education {
+  background-color: var(--navy);
+  color: var(--cream);
+}
+
+.journey-type-internship {
+  background-color: #f2dca0;
+}
+
+.journey-type-work {
+  background-color: #d6342a;
+  color: var(--white);
+}
+
+.journey-dates {
+  font-size: 0.95rem;
+}
+
+.journey-card h3 {
+  font-size: 1.6rem;
+}
+
+.journey-place {
+  margin-top: 6px;
+  font-weight: 400;
+}
+
+.journey-description {
+  max-width: 680px;
+  margin-top: 8px;
+  font-size: 0.95rem;
+  color: var(--gray);
+}
+
+@media (max-width: 700px) {
+  .journey-card {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 24px;
+  }
+}

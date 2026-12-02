@@ -1,0 +1,72 @@
+.contact {
+  padding: var(--gap) 0 0;
+  scroll-margin-top: 80px;
+}
+
+/* Light card: the heading on the left, the form on the right. */
+.contact-card {
+  display: flex;
+  justify-content: space-between;
+  gap: 48px;
+  padding: 48px;
+}
+
+.contact h2 {
+  max-width: 360px;
+  font-size: clamp(2.2rem, 4vw, 3.2rem);
+}
+
+.contact-text {
+  max-width: 360px;
+  margin-top: 24px;
+  color: var(--gray);
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  width: 100%;
+  max-width: 420px;
+}
+
+.contact-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 100%;
+  font-size: 0.85rem;
+}
+
+/* Fields with only a line at the bottom, like in the design. */
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 8px 0;
+  border: none;
+  border-bottom: 1px solid var(--navy);
+  background-color: transparent;
+  color: var(--navy);
+  font-family: var(--font);
+  font-size: 1rem;
+  resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-bottom-width: 2px;
+}
+
+.contact-error {
+  color: #b3261e;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 800px) {
+  .contact-card {
+    flex-direction: column;
+    padding: 32px 24px;
+  }
+}
