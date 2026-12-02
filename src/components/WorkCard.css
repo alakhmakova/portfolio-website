@@ -1,0 +1,110 @@
+.work-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  overflow: hidden;
+  border-radius: var(--radius);
+  transition: transform 0.2s;
+}
+
+.work-card:hover {
+  transform: translateY(-4px);
+}
+
+/* Card sizes in the grid. */
+.card-large {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+
+.card-wide {
+  grid-column: span 2;
+}
+
+.card-tall {
+  grid-row: span 2;
+}
+
+/* A card that takes the whole row, from the first to the last column. */
+.card-full {
+  grid-column: 1 / -1;
+}
+
+/* Card colors. */
+.card-lime {
+  background-color: var(--lime);
+}
+
+.card-navy {
+  background-color: var(--navy);
+  color: var(--white);
+}
+
+.card-outline {
+  border: 1px solid var(--navy);
+}
+
+/* A card with a screenshot: the screenshot is at the top,
+   the text is under it. */
+.card-image {
+  justify-content: flex-start;
+}
+
+/* A card that shows its text at the top and the screenshot under it. */
+.card-text-top {
+  justify-content: flex-start;
+}
+
+.work-image {
+  width: calc(100% - 32px);
+  height: auto;
+  margin: 16px 16px 0;
+  border-radius: 8px;
+}
+
+/* In a card with the text at the top the screenshot goes under the text,
+   at the bottom of the card. */
+.card-text-top .work-image {
+  order: 1;
+  margin: auto 16px 16px;
+}
+
+.work-body {
+  padding: 28px;
+}
+
+.work-meta {
+  margin-bottom: 8px;
+  font-size: 0.85rem;
+  font-weight: 400;
+}
+
+.work-card h3 {
+  font-size: 1.6rem;
+}
+
+.card-large h3 {
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.work-description {
+  margin-top: 8px;
+  font-size: 0.95rem;
+}
+
+.work-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.work-tags li {
+  padding: 2px 12px;
+  border: 1px solid currentColor;
+  border-radius: 50px;
+  font-size: 0.8rem;
+}
+
