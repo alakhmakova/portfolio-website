@@ -15,7 +15,7 @@
    the text on the right. */
 .journey-card {
   display: grid;
-  grid-template-columns: 220px 1fr;
+  grid-template-columns: 220px 1fr auto;
   gap: 32px;
   padding: 32px;
 }
@@ -64,7 +64,17 @@
   color: var(--gray);
 }
 
+/* The link to the project page, on the right side of the card. */
+.journey-link {
+  align-self: center;
+  white-space: nowrap;
+}
+
 @media (max-width: 700px) {
+  .journey-link {
+    justify-self: start;
+  }
+
   .journey-card {
     grid-template-columns: 1fr;
     gap: 16px;

@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import './WorkCard.css'
 
 // One card in the Work grid. Shows a project or the certificates card.
@@ -34,11 +35,16 @@ function WorkCard({ work }) {
           ))}
         </ul>
 
-        {/* The certificates card opens an outside page in a new tab. */}
-        {work.link && (
-          <a href={work.link} target="_blank" rel="noreferrer" className="work-link">
-            View certificates →
-          </a>
+        {work.type === 'project' && (
+          <Link to={`/projects/${work.id}`} className="work-link">
+            Read more →
+          </Link>
+        )}
+
+        {work.type === 'certificates' && (
+          <Link to="/education" className="work-link">
+            Read more →
+          </Link>
         )}
       </div>
     </article>

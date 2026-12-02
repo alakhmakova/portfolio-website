@@ -1,0 +1,129 @@
+.project-page {
+  padding-bottom: var(--gap);
+}
+
+.project-cards {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap);
+}
+
+.project-info {
+  padding: 48px;
+}
+
+.project-back-link {
+  display: inline-block;
+  margin-bottom: 40px;
+  text-decoration: none;
+}
+
+.project-back-link:hover {
+  text-decoration: underline;
+}
+
+.project-back {
+  margin-top: 32px;
+}
+
+.project-meta {
+  margin-bottom: 12px;
+  font-weight: 400;
+}
+
+.project-info h1 {
+  font-size: clamp(2.6rem, 6vw, 4.5rem);
+}
+
+.project-intro {
+  max-width: 640px;
+  margin-top: 20px;
+  font-size: 1.2rem;
+  color: var(--gray);
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.project-tags li {
+  padding: 4px 14px;
+  border-radius: 8px;
+  background-color: var(--lime);
+  font-size: 0.85rem;
+}
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 32px;
+}
+
+.project-live-note {
+  max-width: 640px;
+  margin-top: 16px;
+  font-size: 0.95rem;
+  color: var(--gray);
+}
+
+.project-no-links {
+  color: var(--gray);
+}
+
+.project-image {
+  width: 100%;
+  border-radius: var(--radius);
+}
+
+/* The text is in two columns, so it fills the whole card. */
+.project-details {
+  padding: 48px;
+  column-count: 2;
+  column-gap: 48px;
+}
+
+.project-details p {
+  margin-bottom: 16px;
+  font-size: 1.05rem;
+}
+
+/* Two columns, each with its own title. */
+.project-sections {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  padding: 48px;
+}
+
+.project-sections h2 {
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+}
+
+.project-sections p {
+  margin-bottom: 16px;
+  font-size: 1.05rem;
+}
+
+@media (max-width: 700px) {
+  .project-info,
+  .project-details,
+  .project-sections {
+    padding: 32px 24px;
+  }
+
+  .project-sections {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .project-details {
+    column-count: 1;
+  }
+}

@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import SectionTitle from './SectionTitle.jsx'
 import journey from '../data/journey.js'
 import './Journey.css'
@@ -31,6 +32,13 @@ function Journey() {
                 {step.place && <p className="journey-place">{step.place}</p>}
                 <p className="journey-description">{step.description}</p>
               </div>
+
+              {/* A step that belongs to a project links to the project page. */}
+              {step.project && (
+                <Link to={`/projects/${step.project}`} className="button journey-link">
+                  View project →
+                </Link>
+              )}
             </li>
           ))}
         </ol>

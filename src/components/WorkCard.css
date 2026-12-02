@@ -108,3 +108,9 @@
   font-size: 0.8rem;
 }
 
+.work-link {
+  display: inline-block;
+  margin-top: 20px;
+  font-weight: 400;
+  text-underline-offset: 4px;
+}

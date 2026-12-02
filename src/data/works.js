@@ -4,10 +4,9 @@
 // size  – how big the card is in the grid: 'large', 'wide', 'tall', 'small' or 'full'
 // color – background color of the card: 'lime', 'navy' or 'outline'
 // textPosition – optional, 'top' puts the text at the top of the card and the screenshot under it
-// image, github, repos, live, link – optional, leave them out if there is nothing to show
+// image, github, repos, live – optional, leave them out if there is nothing to show
 // repos – several GitHub repositories, when one card shows more than one project
 // liveNote – optional text under the links, for example when the live app needs a sign-in
-// link  – address of an outside page (for the certificates card)
 // details – longer text for the project page (projects only)
 // sections – instead of details: the text in two columns with a title each, for long descriptions
 const works = [
@@ -23,7 +22,7 @@ const works = [
     color: 'navy',
     image: '/images/spira.jpg',
     github: 'https://github.com/alakhmakova/spira-mindscape',
-    live: 'https://spira-952567559986.europe-west1.run.app/login',
+    live: 'https://spira-952567559986.europe-west1.run.app/',
     liveNote:
       'The live app needs a Google account to sign in. To look at Spira without signing in, clone the repository and run it locally as described in the README.',
     sections: [
@@ -55,7 +54,7 @@ const works = [
     color: 'lime',
     image: '/images/pole-dance.jpg',
     github: 'https://github.com/alakhmakova/pole-dance-easy-learning',
-    live: 'https://pole-dance-easy-learning.vercel.app',
+    live: 'https://pole-dance-easy-git-08310a-anastasiyalakhmakova-5549s-projects.vercel.app/',
     details: [
       'An online pole dance school where adults learn pole elements at their own pace. The catalog groups the elements by category and difficulty, and the user can search them by name and filter them by level. Every element has its own page with a picture, a description and the official IPSF criteria, and a "Mastered" button lets the user mark the elements they have learned and follow their progress in every category.',
       'The goal of the project was to learn the basics of React. I focused on the key React concepts: splitting the site into reusable components, passing data and functions with props, keeping the search text, the chosen level and the user’s progress in state, handling events, loading data with useEffect and fetch (with loading, error and empty states) and moving between pages with React Router.',
@@ -138,12 +137,11 @@ const works = [
   {
     id: 'certificates',
     type: 'certificates',
-    title: 'Educational Certificates',
-    description: 'All my certificates from courses and education, collected on GitHub.',
-    tags: ['GitHub'],
+    title: 'Education and Certificates',
+    description: 'What I learned in my programmes, with my diplomas and certificates.',
+    tags: ['C# .NET', 'Java', 'Testing'],
     size: 'full',
     color: 'navy',
-    link: 'https://github.com/alakhmakova/Educational_certificates',
   },
 ]
 

@@ -1,6 +1,7 @@
 // Education and work experience, newest first.
 // type – 'work', 'internship' or 'education'
 // place – optional, leave it out if there is nothing to show
+// project – optional, the id of a project in works.js: the card gets a link to its page
 const journey = [
   {
     id: 1,
@@ -26,6 +27,7 @@ const journey = [
     dates: 'Autumn 2025',
     title: 'Backend Developer',
     place: 'ZoCom, Stockholm',
+    project: 'zoplanner',
     description:
       'My first experience of building a real product for a real customer, together with several teams. I learned how a system made of several services fits together, from the database and the APIs to the containers that run them, and I learned .NET and C# from scratch quickly enough to deliver working code in them. Working in Scrum with a product owner taught me to clarify requirements early and to explain technical solutions in simple words at sprint demos. With Git Flow and code review of every pull request I learned to write code that other developers read and build on, and writing the documentation and the CI pipeline showed me how much clear setup instructions and automated checks help a whole team.',
   },
