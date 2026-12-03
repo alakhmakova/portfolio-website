@@ -24,7 +24,7 @@ my education and experience, and how to contact me.
   - **Skills** – technologies grouped by area
   - **Projects and Certificates** – a grid of cards with a filter: All, Projects, Certificates
   - **Education & Experience** – a timeline of my studies and jobs
-  - **Contact** – a form that checks the fields and opens an e-mail to me
+  - **Contact** – a form that checks the fields and sends the message to me
 - **Project page** (`/projects/:id`) – more about one project, with links to the code and the live demo:
   Spira, Pole Dance Easy Learning, CV Editor, ZoPlanner and C# Console Applications
 - **Education page** (`/education`) – my programmes, what I learned there, and links to my diplomas
@@ -43,7 +43,8 @@ from every page of the site. **My CV** opens my CV page in a new tab.
 - **Filter** in the projects grid that shows all cards, only projects or only certificates.
 - **A project page for every project,** created from the project's `id` in the address.
 - **Contact form** that checks that all fields are filled and that the e-mail has an `@`,
-  shows an error message, and then opens an e-mail with the text in the visitor's e-mail program.
+  shows an error message, and then sends the message to me through Formspree.
+  While the message is being sent the button shows "Sending...", and after that a thank-you text is shown.
 - **Responsive layout** for desktop, tablet and phone, with a menu button on small screens.
 
 ## Technologies
@@ -54,6 +55,7 @@ from every page of the site. **My CV** opens my CV page in a new tab.
 - **Vite** (development server and build)
 - **HTML5** (semantic tags: `header`, `main`, `section`, `nav`, `footer`) and **CSS3**
   (Grid, Flexbox, media queries, custom properties, `position: sticky`), one CSS file per component
+- **Formspree** for the messages from the contact form, called with `fetch`
 - **Google Fonts:** Outfit
 - **Oxlint** for checking the code
 - **Vercel** for deployment
@@ -66,6 +68,12 @@ You need [Node.js](https://nodejs.org/en) (version 20.19 or newer).
 git clone https://github.com/alakhmakova/portfolio-website.git
 cd portfolio-website
 npm install
+```
+
+Copy `.env.example` to `.env.local` and fill in the Formspree form id
+(see [Contact form](#contact-form)). Then start the site:
+
+```bash
 npm run dev
 ```
 
@@ -88,10 +96,12 @@ src/
   components/      parts of the pages (Header, Hero, WorkCard ...)
   data/            texts of the site: skills, projects and certificates, journey, education
   pages/           HomePage, ProjectPage, EducationPage, NotFoundPage
+  contactApi.js    sends a message from the contact form to Formspree
   App.jsx          header, routes and footer
   main.jsx         starts React and the router
   index.css        colors, fonts and global styles
 docs/screenshots/  screenshots for this README
+.env.example       the environment variables the site needs
 vercel.json        sends every address to index.html, so that the routes work on Vercel
 ```
 
@@ -99,6 +109,18 @@ vercel.json        sends every address to index.html, so that the routes work on
 
 Add a new object to `src/data/works.js`. The card appears in the projects grid,
 and a project page is created automatically from its `id`.
+
+## Contact form
+
+The contact form sends every message to [Formspree](https://formspree.io), a service that receives
+form submissions without a server of my own. Formspree e-mails each message to me and shows it in its dashboard.
+
+How to set it up:
+
+1. Create a free account on [formspree.io](https://formspree.io) and add a new form.
+2. Copy the form id: the last part of the form endpoint `https://formspree.io/f/<form id>`.
+3. Locally: put it into `.env.local` as `VITE_FORMSPREE_FORM_ID`.
+4. On Vercel: add the same variable in **Settings → Environment Variables** and deploy again.
 
 ## Screenshots
 
